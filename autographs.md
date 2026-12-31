@@ -27,3 +27,5 @@ Pramod Misra went from splitting atoms to splitting exposures — signing in fro
 Karthik wonders if reinsurance reserving is done with Bermuda Triangles
 
 Hi everyone. -Ashley
+
+My first commit. No actuarial judgment required. - Q
